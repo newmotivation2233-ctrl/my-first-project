@@ -1,0 +1,394 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="google-site-verification" content="1R_G5qD-zn72re1AWZWDvcD_EzznOh7g1tU4OcGM3Os">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Tools Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <a href="#" class="logo">AI TOOLS <span>HUB</span></a>
+    <nav class="nav-links">
+        <a href="#">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#tools">AI Tools</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <span class="tag">YOUR AI DISCOVERY PLATFORM</span>
+        <h1>Discover The Best <span>AI Tools</span></h1>
+        <p>Find powerful AI tools for writing, images, videos, coding and productivity.</p>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search AI tools...">
+            <button onclick="searchTools()">Search</button>
+        </div>
+    </div>
+</section>
+
+<section id="categories" class="section">
+    <h2>Explore Categories</h2>
+    <p class="section-subtitle">Find the perfect AI tool for your work.</p>
+
+    <div class="category-grid">
+        <button onclick="filterTools('writing')">Writing AI</button>
+        <button onclick="filterTools('image')">Image AI</button>
+        <button onclick="filterTools('video')">Video AI</button>
+        <button onclick="filterTools('coding')">Coding AI</button>
+        <button onclick="filterTools('audio')">Audio AI</button>
+        <button onclick="filterTools('productivity')">Productivity AI</button>
+    </div>
+</section>
+
+<section id="tools" class="section tools-section">
+    <h2>Popular AI Tools</h2>
+    <p class="section-subtitle">Explore useful AI platforms.</p>
+
+    <div class="tool-grid" id="toolGrid">
+
+        <!-- ORIGINAL AI TOOLS -->
+
+        <div class="tool-card" data-category="writing">
+            <div class="tool-icon">✍️</div>
+            <h3>ChatGPT</h3>
+            <p>AI assistant for writing and learning.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://chatgpt.com/" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="image">
+            <div class="tool-icon">🎨</div>
+            <h3>Canva</h3>
+            <p>Create beautiful designs and images.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://www.canva.com/" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="writing">
+            <div class="tool-icon">📝</div>
+            <h3>Grammarly</h3>
+            <p>Improve your writing and grammar.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://www.grammarly.com/" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="video">
+            <div class="tool-icon">🎬</div>
+            <h3>CapCut</h3>
+            <p>Edit videos with creative tools.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://www.capcut.com/" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="coding">
+            <div class="tool-icon">💻</div>
+            <h3>GitHub Copilot</h3>
+            <p>AI coding assistance for developers.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://github.com/features/copilot" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="audio">
+            <div class="tool-icon">🎙️</div>
+            <h3>ElevenLabs</h3>
+            <p>Create realistic AI voices.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://elevenlabs.io/" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="image">
+            <div class="tool-icon">🖼️</div>
+            <h3>Adobe Firefly</h3>
+            <p>Generate creative AI images.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://firefly.adobe.com/" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="productivity">
+            <div class="tool-icon">⚡</div>
+            <h3>Notion AI</h3>
+            <p>Organize notes and improve productivity.</p>
+            <span class="tool-type">Paid features</span>
+            <a href="https://www.notion.com/" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="writing">
+            <div class="tool-icon">🤖</div>
+            <h3>Claude</h3>
+            <p>AI assistant for writing, research and ideas.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://claude.ai/" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="writing">
+            <div class="tool-icon">🔎</div>
+            <h3>Perplexity AI</h3>
+            <p>AI-powered search and research assistant.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://www.perplexity.ai/" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="image">
+            <div class="tool-icon">🖌️</div>
+            <h3>Leonardo AI</h3>
+            <p>Create stunning AI-generated images.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://leonardo.ai/" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="image">
+            <div class="tool-icon">✨</div>
+            <h3>Ideogram</h3>
+            <p>Generate creative images and designs.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://ideogram.ai/" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="video">
+            <div class="tool-icon">🎥</div>
+            <h3>Runway</h3>
+            <p>Create and edit videos using AI.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://runwayml.com/" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="video">
+            <div class="tool-icon">🎞️</div>
+            <h3>Pika</h3>
+            <p>Turn creative ideas into AI videos.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://pika.art/" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="coding">
+            <div class="tool-icon">💻</div>
+            <h3>Replit</h3>
+            <p>Build and develop applications with AI.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://replit.com/" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="audio">
+            <div class="tool-icon">🎵</div>
+            <h3>Suno AI</h3>
+            <p>Create original music using AI.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://suno.com/" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="productivity">
+            <div class="tool-icon">📊</div>
+            <h3>Gamma</h3>
+            <p>Create presentations and documents with AI.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://gamma.app/" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="productivity">
+            <div class="tool-icon">🧠</div>
+            <h3>Zapier</h3>
+            <p>Automate tasks and connect your favorite apps.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://zapier.com/" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <!-- NEW AI TOOLS -->
+
+        <div class="tool-card" data-category="writing">
+            <div class="tool-icon">✍️</div>
+            <h3>QuillBot</h3>
+            <p>Rewrite and improve your writing with AI.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://quillbot.com/" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="image">
+            <div class="tool-icon">🎨</div>
+            <h3>Microsoft Designer</h3>
+            <p>Create beautiful AI-powered designs.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://designer.microsoft.com/" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="video">
+            <div class="tool-icon">🎬</div>
+            <h3>InVideo AI</h3>
+            <p>Create videos from text prompts.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://invideo.io/" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="coding">
+            <div class="tool-icon">💻</div>
+            <h3>Cursor</h3>
+            <p>AI-powered code editor for developers.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://cursor.com/" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="audio">
+            <div class="tool-icon">🎧</div>
+            <h3>Adobe Podcast</h3>
+            <p>Improve voice recordings and audio quality.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://podcast.adobe.com/" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="productivity">
+            <div class="tool-icon">📋</div>
+            <h3>ClickUp AI</h3>
+            <p>Manage projects and organize your work.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://clickup.com/ai" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="writing">
+            <div class="tool-icon">📚</div>
+            <h3>DeepSeek</h3>
+            <p>AI assistant for reasoning and problem solving.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://www.deepseek.com/" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="image">
+            <div class="tool-icon">🖼️</div>
+            <h3>Remove.bg</h3>
+            <p>Remove image backgrounds automatically.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://www.remove.bg/" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="video">
+            <div class="tool-icon">📹</div>
+            <h3>Descript</h3>
+            <p>Edit videos and audio using text.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://www.descript.com/" target="_blank">Visit Website ↗</a>
+        </div>
+
+        <div class="tool-card" data-category="audio">
+            <div class="tool-icon">🎤</div>
+            <h3>Speechify</h3>
+            <p>Convert written text into natural speech.</p>
+            <span class="tool-type">Free & Paid</span>
+            <a href="https://speechify.com/" target="_blank">Visit Website ↗</a>
+        </div>
+
+    </div>
+
+    <p id="noResults" style="display:none;">
+        No matching tools found.
+    </p>
+
+    <button class="reset-btn" onclick="showAllTools()">Show All Tools</button>
+</section>
+
+<section id="about" class="section about-section">
+    <h2>About AI Tools Hub</h2>
+    <p>
+        AI Tools Hub helps students, creators, developers and businesses
+        discover useful artificial intelligence tools in one place.
+    </p>
+</section>
+
+<footer>
+    <h3>AI TOOLS HUB</h3>
+    <p>Discover. Create. Innovate.</p>
+    <p>© 2026 AI Tools Hub. All Rights Reserved.</p>
+</footer>
+
+<script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const searchInput = document.getElementById("searchInput");
+    const cards = document.querySelectorAll(".tool-card");
+    const noResults = document.getElementById("noResults");
+
+    function searchTools() {
+
+        const search = searchInput.value.toLowerCase().trim();
+        let count = 0;
+
+        cards.forEach(function(card) {
+
+            const name = card.querySelector("h3").textContent.toLowerCase();
+            const description = card.querySelector("p").textContent.toLowerCase();
+            const category = card.dataset.category.toLowerCase();
+            const type = card.querySelector(".tool-type").textContent.toLowerCase();
+
+            const searchableText = name + " " + description + " " + category + " " + type;
+
+            if (searchableText.includes(search)) {
+                card.style.display = "";
+                count++;
+            } else {
+                card.style.display = "none";
+            }
+
+        });
+
+        noResults.style.display = count === 0 ? "block" : "none";
+    }
+
+    function filterTools(category) {
+
+        searchInput.value = "";
+        let count = 0;
+
+        cards.forEach(function(card) {
+
+            if (card.dataset.category === category) {
+                card.style.display = "";
+                count++;
+            } else {
+                card.style.display = "none";
+            }
+
+        });
+
+        noResults.style.display = count === 0 ? "block" : "none";
+    }
+
+    function showAllTools() {
+
+        searchInput.value = "";
+
+        cards.forEach(function(card) {
+            card.style.display = "";
+        });
+
+        noResults.style.display = "none";
+    }
+
+    window.searchTools = searchTools;
+    window.filterTools = filterTools;
+    window.showAllTools = showAllTools;
+
+    searchInput.addEventListener("input", searchTools);
+
+    searchInput.addEventListener("keydown", function(event) {
+
+        if (event.key === "Enter") {
+            searchTools();
+        }
+
+    });
+
+});
+</script>
+
+});
+</script>
+
+</body>
+</html>
